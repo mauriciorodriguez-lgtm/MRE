@@ -1,0 +1,8 @@
+{
+  "name": "Upcontrol Agente de Calidad",
+  "description": "Agente inteligente especializado en requisitos de calidad para producción nacional, importación y exportación.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
